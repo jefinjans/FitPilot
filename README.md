@@ -14,7 +14,7 @@ FitPilot is an offline workout planner and training log for Android. Your profil
 
 The v1.0.0 ARM64 standalone preview has been tested on a phone with airplane mode enabled. The app stores its data locally. Preserve the original installation before changing signing keys or reinstalling.
 
-Download the exact signed preview and source archive from the [releases page](https://github.com/jefinjans/FitPilot/releases) when available.
+[Download the signed ARM64 APK](https://github.com/jefinjans/FitPilot/releases/download/v1.0.0-preview/FitPilot-1.0.0-arm64.apk) · [Original source ZIP](https://github.com/jefinjans/FitPilot/releases/download/v1.0.0-preview/FitPilot-v1.0.0.zip) · [Release notes and checksums](https://github.com/jefinjans/FitPilot/releases/tag/v1.0.0-preview).
 
 ## Screenshots
 
