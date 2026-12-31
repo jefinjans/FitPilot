@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "FitPilot",
+    "slug": "fitpilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fitpilot",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "android": {
+      "package": "com.fitpilot.workout",
+      "adaptiveIcon": {
+        "backgroundColor": "#101310",
+        "foregroundImage": "./assets/icon-foreground.png"
+      },
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#101310",
+          "image": "./assets/icon-foreground.png",
+          "imageWidth": 124
+        }
+      ],
+      "expo-sharing",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
